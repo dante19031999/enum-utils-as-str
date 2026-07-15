@@ -1,0 +1,5 @@
+error: Invalid cast style: incorrect case
+ --> tests/fail/incorrect_case.rs:5:28
+  |
+5 | #[enumeration(rename_all = "incorrect case")]
+  |                            ^^^^^^^^^^^^^^^^

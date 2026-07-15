@@ -1,0 +1,24 @@
+[package]
+name = "enum_utils_as_str"
+version = "0.1.0"
+authors = ["Dante Doménech <dante19031999@gmail.com>"]
+description = "Procedural macros to derive AsStr, AsRef<str>, and VariantName for enums, fully compatible with enum_utils and Serde."
+license = "Apache-2.0"
+edition = "2021"
+keywords = ["proc-macro", "enum", "as-str", "variant-name", "serialization"]
+categories = ["rust-patterns", "development-tools::procedural-macros"]
+
+[lib]
+proc-macro = true
+
+[features]
+documentacion = ["dep:enum-utils"]
+
+[dependencies]
+quote = "1"
+syn = "2.0"
+enum-utils = { version = "0.1.0", optional = true }
+
+[dev-dependencies]
+trybuild = "1.0"
+enum-utils = { version = "0.1.0" }
